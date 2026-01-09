@@ -1,1 +1,2 @@
 nombre = Marco Duilio Dominguez Martinez
+Carrera = Infraestructura en Redes Digitales
