@@ -1,4 +1,3 @@
 Nombre = Marco Duilio Dominguez Martinez
 Carrera = Infraestructura en Redes Digitales
 Edad = 17 años
-Cumpleaños: 26 de Marzo
